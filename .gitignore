@@ -1,0 +1,14 @@
+target
+.classpath
+.project
+.settings
+
+# Local database runtime artifacts
+db/hsqldb/jpetstore.lck
+db/hsqldb/jpetstore.log
+db/hsqldb/jpetstore.properties
+
+# IDE and generated metadata
+.metadata/
+bin/
+src/main/webapp/META-INF/maven/
